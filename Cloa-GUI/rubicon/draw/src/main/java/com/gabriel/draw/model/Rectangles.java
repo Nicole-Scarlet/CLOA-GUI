@@ -1,0 +1,20 @@
+package com.gabriel.draw.model;
+
+
+import com.gabriel.draw.service.RectangleRendererService;
+import lombok.Data;
+import com.gabriel.drawfx.model.Shape;
+import java.awt.*;
+
+
+@Data
+public class Rectangles extends Shape {
+
+    public Rectangles(Point start, Point end) {
+        super(start);
+        this.setEnd(end);
+        this.setColor(Color.GREEN);
+        this.setRendererService(new RectangleRendererService());
+    }
+}
+
